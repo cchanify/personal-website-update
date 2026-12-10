@@ -1,5 +1,5 @@
 import React from 'react';
-import { Jumbotron, Button, Container, Row, Col, CardText} from 'reactstrap';
+import { Button, Container, Row, Col, CardText} from 'reactstrap';
 //import styled from 'styled-components';
 
 import img from './images/crater.png';
@@ -10,7 +10,7 @@ const Home = (props) => {
   return (
     <div>
       <Container><Col><CardText></CardText><Row>
-        <Jumbotron>
+        <div className="p-5 mb-4 bg-light rounded-3">
           <h1 className="display-3"><img height="200px" src={me} alt="me" /> Hello, world!</h1>
           <p className="lead"> My name is Connor. I work at Uber as a Security Engineer. </p>
           {/* <p> <img height="200px" src={me} alt="me" /> </p> */}
@@ -28,7 +28,7 @@ const Home = (props) => {
             <Button href="https://www.linkedin.com/in/connor-hanify-848063114/" color="primary" target="_blank">LinkedIn</Button> {' '}
             {/* <Button href={resume} width="800px" height="2100px"  color="primary" target="_blank">Resume</Button> */}
           </p>
-        </Jumbotron>
+        </div>
       </Row></Col></Container>
     </div>
 
