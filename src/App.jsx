@@ -1,8 +1,9 @@
 import React, { Component } from 'react';
 import {
   BrowserRouter as Router,
+  Routes,
   Route
-} from 'react-router-dom';
+} from 'react-router';
 import {
   Navbar,
   NavbarBrand,
@@ -25,7 +26,7 @@ class App extends Component {
         <div>
           <Navbar color="light" light expand="md">
             <NavbarBrand href="/">Connor Hanify</NavbarBrand>
-              <Nav className="ml-auto" navbar>
+              <Nav className="ms-auto" navbar>
               
                 {/* <NavItem>
                   <NavLink href="/about">About</NavLink>
@@ -52,13 +53,15 @@ class App extends Component {
               </Nav>
           </Navbar>
 
-          <Route exact path="/" component={Home}/>
+          <Routes>
+            <Route path="/" element={<Home />} />
           {/* <Route path="/about" component={Home}/> */}
-          <Route path="/projects" component={Projects}/>
-          <Route path="/links" component={Links}/>
-          <Route path="/crypto" component={Crypto}/>
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/links" element={<Links />} />
+          <Route path="/crypto" element={<Crypto />} />
           {/* <Route path="/books" component={Books}/> */}
           {/* <Route path="/Thoughts" component={Thoughts}/> */}
+          </Routes>
         </div>
       </Router>
     );
